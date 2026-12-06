@@ -1,4 +1,5 @@
 # WireGuard und Pi-hole
+> **Update:** Der VPN läuft jetzt zusätzlich mit AmneziaWG, damit er auch in Netzwerken mit Sperren funktioniert. → [Zum Update](UPDATE-AmneziaWG.md)
 
 WireGuard Split-Tunnel-VPN mit Pi-hole DNS-Server.
 
